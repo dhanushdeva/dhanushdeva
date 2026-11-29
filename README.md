@@ -47,6 +47,8 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| **microservice-demo**<br/><sub>private repo</sub> | Two Spring Boot microservices behind a Spring Cloud Gateway. The student service and the class service each own their MongoDB data. The class service calls the student service over REST and publishes "topper published" events to Kafka. | Java, Spring Boot, Spring Cloud Gateway, MongoDB, Kafka, Docker |
+| **usermanagement-service**<br/><sub>private repo</sub> | User and realm-role management REST API backed by Keycloak in Docker, secured with Spring Security OAuth2 and role-based API access | Java, Spring Boot, Spring Security, Keycloak, Docker |
 | [Portfolio](https://dhanushdeva-portfolio.vercel.app) | My personal site, responsive and hosted on Vercel | HTML, CSS, JavaScript |
 | [LeetCode-Solved-Problems](https://github.com/dhanushdeva/LeetCode-Solved-Problems) | My LeetCode solutions, synced with LeetHub | Java |
 | [reactAPI-project](https://github.com/dhanushdeva/reactAPI-project) | Search app that fetches results from an external API and shows them as cards | React |
