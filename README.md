@@ -4,6 +4,7 @@
 <p align="center">
   <a href="https://dhanushdeva-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-dhanushdeva--portfolio.vercel.app-7c9cff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/dhanush-d-917862251"><img src="https://img.shields.io/badge/LinkedIn-Dhanush%20D-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/dhanush_347"><img src="https://img.shields.io/badge/Instagram-%40dhanush__347-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 ---
@@ -58,4 +59,4 @@
 
 ### Get in touch
 
-The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/dhanush-d-917862251) or the contact section of my [portfolio](https://dhanushdeva-portfolio.vercel.app).
+The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/dhanush-d-917862251), [Instagram](https://www.instagram.com/dhanush_347) or the contact section of my [portfolio](https://dhanushdeva-portfolio.vercel.app).
