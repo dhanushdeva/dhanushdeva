@@ -14,6 +14,7 @@
 - I work as a **backend developer at Comviva**: full-time since January 2026, after an internship from October to December 2025.
 - My day-to-day is **microservices** in **Java** and **Spring Boot**, with **MongoDB** for storage, **Kafka** for events between services, and **Keycloak** for security.
 - I hold a **B.E. in Computer Science** from St. Joseph's Institute of Technology.
+- Outside work I built **Memory Vault**, a time-locked surprise page app, with Spring Boot, MongoDB and React.
 - I keep my problem solving sharp with Java on LeetCode.
 
 ### Tech stack
@@ -48,6 +49,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| **memory-vault**<br/><sub>private repo</sub> | Time-locked surprise pages for birthdays and special days: countdown until the day, then message, photo timeline and friends' wishes. Share by link, QR code or email. | Java, Spring Boot, Spring Security, MongoDB, React, TypeScript |
 | **microservice-demo**<br/><sub>private repo</sub> | Two Spring Boot microservices behind a Spring Cloud Gateway. The student service and the class service each own their MongoDB data. The class service calls the student service over REST and publishes "topper published" events to Kafka. | Java, Spring Boot, Spring Cloud Gateway, MongoDB, Kafka, Docker |
 | **usermanagement-service**<br/><sub>private repo</sub> | User and realm-role management REST API backed by Keycloak in Docker, secured with Spring Security OAuth2 and role-based API access | Java, Spring Boot, Spring Security, Keycloak, Docker |
 | [Portfolio](https://dhanushdeva-portfolio.vercel.app) | My personal site, responsive and hosted on Vercel | HTML, CSS, JavaScript |
